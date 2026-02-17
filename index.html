@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Lì Xì Bí Mật 💌</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #ff4d4d, #ffcc00);
+  color: white;
+  padding-top: 100px;
+}
+.box {
+  background: rgba(255,255,255,0.15);
+  padding: 40px;
+  border-radius: 20px;
+  display: inline-block;
+}
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background: white;
+  color: #ff4d4d;
+  cursor: pointer;
+  margin-top: 20px;
+}
+button:hover {
+  background: #ffe6e6;
+}
+.result {
+  font-size: 28px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+  <h1>🎁 Lì Xì Bí Mật 🎁</h1>
+  <p>Bấm nút để nhận lì xì từ người thương 💖</p>
+  <button onclick="randomMoney()">Bốc Lì Xì</button>
+  <div class="result" id="money"></div>
+</div>
+
+<script>
+function randomMoney() {
+  let amounts = [50000, 70000, 150000, 200000];
+  let random = amounts[Math.floor(Math.random() * amounts.length)];
+  document.getElementById("money").innerHTML = 
+    "💸 Bạn nhận được: " + random.toLocaleString('vi-VN') + "đ";
+}
+</script>
+
+</body>
+</html>
